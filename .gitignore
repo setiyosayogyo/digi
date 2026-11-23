@@ -1,0 +1,34 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Upload dan generated files
+public/*
+dist/*
+backup/*
+storage/*
+*.log
+*.tmp
+
+# Backup
+*.zip
+*.7z
+*.rar
+*.bak
+*.sql
+
+# GitHub metadata
+.github/
+
+# Node package cache
+node_modules/
+
+# Rahasia: koneksi DB & konfigurasi lokal
+system/conn.php
+.env
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
