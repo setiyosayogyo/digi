@@ -1,0 +1,14 @@
+# Folder foto: hanya boleh menyajikan gambar, tidak boleh eksekusi script
+Options -Indexes
+
+<FilesMatch "\.(?i:php\d?|phtml|phar|pl|py|cgi|sh|asp|aspx|tmp)$">
+    Require all denied
+</FilesMatch>
+
+<IfModule php_module>
+    php_flag engine off
+</IfModule>
+
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+</IfModule>

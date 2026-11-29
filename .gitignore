@@ -3,10 +3,8 @@ Thumbs.db
 Desktop.ini
 
 # Upload dan generated files
-public/*
-dist/*
 backup/*
-storage/*
+storage/logs/*
 *.log
 *.tmp
 
@@ -15,7 +13,6 @@ storage/*
 *.7z
 *.rar
 *.bak
-*.sql
 
 # GitHub metadata
 .github/
@@ -24,7 +21,7 @@ storage/*
 node_modules/
 
 # Rahasia: koneksi DB & konfigurasi lokal
-system/conn.php
+# system/conn.php
 .env
 
 # Editor / OS
