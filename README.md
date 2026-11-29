@@ -2,7 +2,7 @@
 
 # 🏭 DIGI — Digital Plant Dashboard
 
-**Platform web internal yang cepat, aman, dan siap pakai untuk digitalisasi operasional pabrik.**
+**Platform web internal yang cepat, aman, dan siap pakai untuk digitalisasi operasional pabrik/kantor.**
 
 Dibangun dengan PHP Native (MVC) · MySQL/MariaDB · Bootstrap 5 · **AdminLTE 4** · jQuery
 
@@ -36,9 +36,11 @@ Dibangun dengan PHP Native (MVC) · MySQL/MariaDB · Bootstrap 5 · **AdminLTE 4
 
 ## 🎯 Tentang DIGI
 
-**DIGI** adalah fondasi aplikasi web internal pabrik: dashboard, input data harian, checklist, KPI, logistik, quality, dan modul lain cukup ditambahkan sebagai *modul* tanpa menyentuh inti aplikasi.
+**DIGI** adalah fondasi aplikasi web internal pabrik/kantor: dashboard, input data harian, checklist, KPI, logistik, quality, dan modul lain cukup ditambahkan sebagai *modul* tanpa menyentuh inti aplikasi.
 
 Login, hak akses, navigasi, layout, dan keamanan **sudah disiapkan**. Developer cukup fokus pada logika bisnis modulnya.
+Load SQL File yang ada di storage untuk mendapatkan setup database digi dan tabel standard berikut dengan login administrator dan user.
+Login dengan Admin20765 (p:angka1234) untuk mendapatkan akses penuh termasuk menambah modul dan menambah user.
 
 ```
 Login ─► Gerbang Keamanan ─► Daftar Modul (sesuai Role) ─► Modul ─► Data
